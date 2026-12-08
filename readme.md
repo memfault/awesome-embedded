@@ -10,7 +10,8 @@
 
 ## C Libraries
 
-- [embeddedartistry/libc](https://github.com/embeddedartistry/libc) - A small
+- [cc_task](https://github.com/ivan7wl/cc_task) - Async/await C coroutines with closures, fitting in a single CPU cache line, with bare-metal ARM/RISC-V, no-libc, and zero-allocation support.
+-  [embeddedartistry/libc](https://github.com/embeddedartistry/libc) - A small
   embedded C library with no dynamic memory allocation.
 - [json-build](https://github.com/lcsmuller/json-build) - C89 tiny zero-allocation
   JSON serializer.
