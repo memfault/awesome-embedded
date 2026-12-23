@@ -72,6 +72,7 @@
 - [Compiler Explorer](https://godbolt.org/) - Online compiler comparison tool
 - [OSRTOS](https://www.osrtos.com/) - Website with an up-to-date list of open source RTOS's
 - [Embedded Systems Security and TrustZone](https://embeddedsecurity.io/)
+- [TriCore GCC for macOS](https://github.com/winterlzd/tricore-gcc-macos-arm64) - Native Apple Silicon cross-compilation, flashing and debugging toolkit for Infineon AURIX microcontrollers.
 
 ### Firmware Update Theory
 
